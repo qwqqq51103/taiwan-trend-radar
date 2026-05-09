@@ -1,0 +1,5 @@
+name,url,city,category,source_type,provider,is_active,notes
+文化部藝文活動全部類別,https://cloud.culture.tw/frontsite/trans/SearchShowAction.do?method=doFindTypeJ&category=all,全台,藝文活動,culture_json,文化部 iCulture,1,政府開放資料每日更新；活動存在訊號，需用 YouTube/News/Trends 驗證熱度
+範例：單一活動頁,https://example.com/event-page,台北,快閃活動,html,手動 watchlist,0,改成真實公開活動頁並把 is_active 改成 1
+範例：活動 RSS,https://example.com/events.rss,全台,活動,rss,手動 watchlist,0,若場館有 RSS 可改成真實網址
+範例：活動 iCal,https://example.com/events.ics,全台,活動,ical,手動 watchlist,0,若場館有 iCal 可改成真實網址
